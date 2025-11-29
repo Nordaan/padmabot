@@ -1,0 +1,35 @@
+{
+    "training_date": "2025-11-22 08:20:18",
+    "total_training_pairs": 428,
+    "total_test_pairs": 107,
+    "final_accuracy": 38.31775700934579,
+    "training_history": [
+        {
+            "epoch": 1,
+            "accuracy": 29.906542056074763,
+            "loss": 70.09345794392524,
+            "time": 161.40945434570312,
+            "pairs_trained": 142
+        },
+        {
+            "epoch": 2,
+            "accuracy": 38.31775700934579,
+            "loss": 61.68224299065421,
+            "time": 238.359947681427,
+            "pairs_trained": 142
+        },
+        {
+            "epoch": 3,
+            "accuracy": 38.31775700934579,
+            "loss": 61.68224299065421,
+            "time": 280.9712300300598,
+            "pairs_trained": 142
+        }
+    ],
+    "summary": {
+        "best_accuracy": 38.31775700934579,
+        "worst_accuracy": 29.906542056074763,
+        "average_accuracy": 35.51401869158878,
+        "total_training_time": 680.7406320571899
+    }
+}
